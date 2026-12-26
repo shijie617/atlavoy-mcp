@@ -1,0 +1,10 @@
+{
+  "name": "atlavoy",
+  "version": "1.0.0",
+  "description": "Zero-auth Remote MCP server for Atlavoy Southeast Asia marine expeditions — small-group snorkeling, PADI/SSI/AIDA diving, 4K underwater shoots, 12-month monsoon visibility, transparent USD/EUR/THB quotes, and mixed-group boat planning.",
+  "mcpServers": {
+    "atlavoy": {
+      "httpUrl": "https://atlavoy.com/api/mcp"
+    }
+  }
+}
