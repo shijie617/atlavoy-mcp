@@ -1,5 +1,6 @@
 # Atlavoy Remote MCP Server (`atlavoy-mcp`)
 
+[![Atlavoy MCP connector](https://glama.ai/mcp/connectors/com.atlavoy/atlavoy-southeast-asia-marine-and-dive-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.atlavoy/atlavoy-southeast-asia-marine-and-dive-mcp)
 [![MCP Endpoint](https://img.shields.io/badge/MCP-Streamable%20HTTP-53b8c8?style=flat-square)](https://atlavoy.com/for-agents)
 [![Official MCP Registry](https://img.shields.io/badge/Official%20MCP%20Registry-Active-38bdf8?style=flat-square)](https://registry.modelcontextprotocol.io/v0.1/servers?search=atlavoy)
 [![Not Human Search](https://img.shields.io/badge/Not%20Human%20Search-100%2F100-10b981?style=flat-square)](https://nothumansearch.ai/site/atlavoy.com)
@@ -56,7 +57,7 @@ docker run -i --rm atlavoy-mcp
 
 ## Try Online with MCP Inspector / Glama
 
-You can inspect all 9 tools, 2 resources, and 2 prompt templates online via **[Glama MCP Inspector](https://glama.ai/mcp/inspector)** or directly in your browser using the built-in Live MCP Inspector at **[atlavoy.com/for-agents](https://atlavoy.com/for-agents)**.
+You can explore Atlavoy's Remote MCP Connector directly on **[Glama](https://glama.ai/mcp/connectors/com.atlavoy/atlavoy-southeast-asia-marine-and-dive-mcp)**, test all 9 tools, 2 resources, and 2 prompt templates via **[Glama MCP Inspector](https://glama.ai/mcp/inspector)**, or use the built-in Live MCP Inspector at **[atlavoy.com/for-agents](https://atlavoy.com/for-agents)**.
 
 ---
 
