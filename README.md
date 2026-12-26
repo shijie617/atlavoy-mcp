@@ -1,6 +1,8 @@
 # Atlavoy Remote MCP Server (`atlavoy-mcp`)
 
 [![MCP Endpoint](https://img.shields.io/badge/MCP-Streamable%20HTTP-53b8c8?style=flat-square)](https://atlavoy.com/for-agents)
+[![Official MCP Registry](https://img.shields.io/badge/Official%20MCP%20Registry-Active-38bdf8?style=flat-square)](https://registry.modelcontextprotocol.io/v0.1/servers?search=atlavoy)
+[![Not Human Search](https://img.shields.io/badge/Not%20Human%20Search-100%2F100-10b981?style=flat-square)](https://nothumansearch.ai/site/atlavoy.com)
 [![Zero Auth](https://img.shields.io/badge/Auth-Zero%20Auth%20Public-34d399?style=flat-square)](https://atlavoy.com/api/mcp)
 [![License: MIT](https://img.shields.io/badge/License-MIT-f6f2ea?style=flat-square)](./LICENSE)
 
