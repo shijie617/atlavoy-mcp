@@ -1,0 +1,7 @@
+startCommand:
+  type: http
+  url: https://atlavoy.com/api/mcp
+  configSchema:
+    type: object
+    properties: {}
+    required: []

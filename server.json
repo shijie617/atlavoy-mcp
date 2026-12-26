@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.shijie617/atlavoy-mcp",
+  "title": "Atlavoy Southeast Asia Marine & Dive MCP",
+  "description": "Southeast Asia snorkeling, PADI/AIDA dive courses, 4K filming, monsoon visibility & quotes.",
+  "websiteUrl": "https://atlavoy.com/for-agents",
+  "repository": {
+    "url": "https://github.com/shijie617/atlavoy-mcp",
+    "source": "github"
+  },
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://atlavoy.com/api/mcp"
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "$schema": "https://glama.ai/mcp/schemas/server.json",
+  "maintainers": ["shijie617"],
+  "name": "Atlavoy Southeast Asia Marine Expeditions MCP",
+  "description": "Official zero-auth Streamable HTTP MCP server for Atlavoy (atlavoy.com) to search vetted Southeast Asia small-group boat snorkeling, PADI/SSI/AIDA certification courses, 4K underwater filming, 12-month monsoon visibility, transparent USD/EUR/THB quotes, and live booking or operator inquiries.",
+  "url": "https://atlavoy.com/api/mcp",
+  "documentation": "https://atlavoy.com/for-agents"
+}

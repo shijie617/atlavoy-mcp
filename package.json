@@ -1,0 +1,36 @@
+{
+  "name": "atlavoy-mcp",
+  "version": "1.0.0",
+  "description": "Official MCP server (Stdio bridge + Streamable HTTP) for Atlavoy — curated Southeast Asia boat snorkeling, PADI/SSI/AIDA certifications, 4K underwater filming, 12-month monsoon visibility & transparent quotes.",
+  "type": "module",
+  "bin": {
+    "atlavoy-mcp": "./bin/atlavoy-mcp.mjs"
+  },
+  "scripts": {
+    "start": "node ./bin/atlavoy-mcp.mjs"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "travel",
+    "scuba-diving",
+    "snorkeling",
+    "freediving",
+    "southeast-asia",
+    "phuket",
+    "bali",
+    "bohol",
+    "semporna",
+    "atlavoy",
+    "ai-agents"
+  ],
+  "homepage": "https://atlavoy.com/for-agents",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/shijie617/atlavoy-mcp.git"
+  },
+  "license": "MIT"
+}
