@@ -27,10 +27,14 @@ Connect **Claude Code, Claude Desktop, Cursor, Windsurf, Codex, Antigravity**, o
 }
 ```
 
-### 2. Claude Code CLI
+### 2. Claude Code CLI & Gemini CLI Extension
 
 ```bash
+# Claude Code CLI
 claude mcp add --transport http atlavoy https://atlavoy.com/api/mcp
+
+# Google Gemini CLI Extension (auto-configured via gemini-extension.json)
+gemini extensions install https://github.com/shijie617/atlavoy-mcp
 ```
 
 ### 3. Local Stdio Bridge (Zero-Dependency Node.js `>=18` or Docker)
