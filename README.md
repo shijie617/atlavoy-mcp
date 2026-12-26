@@ -6,6 +6,8 @@
 [![Not Human Search](https://img.shields.io/badge/Not%20Human%20Search-100%2F100-10b981?style=flat-square)](https://nothumansearch.ai/site/atlavoy.com)
 [![Zero Auth](https://img.shields.io/badge/Auth-Zero%20Auth%20Public-34d399?style=flat-square)](https://atlavoy.com/api/mcp)
 [![License: MIT](https://img.shields.io/badge/License-MIT-f6f2ea?style=flat-square)](./LICENSE)
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-shijie617-atlavoy-mcp-0483be3c/badge.svg)](https://www.tensorblock.co/mcp/servers/github-shijie617-atlavoy-mcp-0483be3c)
+
 
 Official **Remote Model Context Protocol (MCP) v1.0.0** server (`io.github.shijie617/atlavoy-mcp`) for **[Atlavoy](https://atlavoy.com)** — an AI-native, transparent Southeast Asia marine expeditions platform connecting travelers with vetted independent local operators for **small-group boat snorkeling, PADI/SSI/AIDA certification courses, and same-day 4K underwater filming** across **Phuket, Bali (Nusa Penida & Amed), Bohol (Panglao & Balicasag), Semporna (Mabul & Sipadan), and Koh Tao**.
 
