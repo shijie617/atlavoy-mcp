@@ -55,9 +55,12 @@ docker run -i --rm atlavoy-mcp
 
 ---
 
-## Try Online with MCP Inspector / Glama
+## Try Online with Glama & MCP Inspector
 
-You can explore Atlavoy's Remote MCP Connector directly on **[Glama](https://glama.ai/mcp/connectors/com.atlavoy/atlavoy-southeast-asia-marine-and-dive-mcp)**, test all 9 tools, 2 resources, and 2 prompt templates via **[Glama MCP Inspector](https://glama.ai/mcp/inspector)**, or use the built-in Live MCP Inspector at **[atlavoy.com/for-agents](https://atlavoy.com/for-agents)**.
+You can explore Atlavoy's verified MCP listing on **[Glama](https://glama.ai/mcp/connectors/com.atlavoy/atlavoy-southeast-asia-marine-and-dive-mcp)** before installing it locally:
+
+- Browse all 9 tools, 2 resources, and 2 prompt templates and check its quality score on **[Glama](https://glama.ai/mcp/connectors/com.atlavoy/atlavoy-southeast-asia-marine-and-dive-mcp)**
+- Test the live server online with zero setup using **[Glama MCP Inspector](https://glama.ai/mcp/inspector)** or our built-in browser Inspector at **[atlavoy.com/for-agents](https://atlavoy.com/for-agents)**
 
 ---
 
